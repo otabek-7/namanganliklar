@@ -1,0 +1,509 @@
+/** @format */
+@font-face {
+  font-family: "Rubik";
+  src: url("/font/Rubik-Black.woff2") format("woff2"),
+    url("/font/Rubik-Black.woff") format("woff");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Rubik";
+  src: url("/font/Rubik-Bold.woff2") format("woff2"),
+    url("/font/Rubik-Bold.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Rubik";
+  src: url("/font/Rubik-BlackItalic.woff2") format("woff2"),
+    url("/font/Rubik-BlackItalic.woff") format("woff");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Rubik";
+  src: url("/font/Rubik-BoldItalic.woff2") format("woff2"),
+    url("/font/Rubik-BoldItalic.woff") format("woff");
+  font-weight: bold;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Rubik";
+  src: url("/font/Rubik-ExtraBold.woff2") format("woff2"),
+    url("/font/Rubik-ExtraBold.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Rubik";
+  src: url("/font/Rubik-ExtraBoldItalic.woff2") format("woff2"),
+    url("/font/Rubik-ExtraBoldItalic.woff") format("woff");
+  font-weight: bold;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Rubik";
+  src: url("/font/Rubik-Italic.woff2") format("woff2"),
+    url("/font/Rubik-Italic.woff") format("woff");
+  font-weight: normal;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Rubik";
+  src: url("/font/Rubik-Light.woff2") format("woff2"),
+    url("/font/Rubik-Light.woff") format("woff");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Rubik";
+  src: url("/font/Rubik-LightItalic.woff2") format("woff2"),
+    url("/font/Rubik-LightItalic.woff") format("woff");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Rubik";
+  src: url("/font/Rubik-Medium.woff2") format("woff2"),
+    url("/font/Rubik-Medium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Rubik";
+  src: url("/font/Rubik-MediumItalic.woff2") format("woff2"),
+    url("/font/Rubik-MediumItalic.woff") format("woff");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Rubik";
+  src: url("/font/Rubik-Regular.woff2") format("woff2"),
+    url("/font/Rubik-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Rubik";
+  src: url("/font/Rubik-SemiBold.woff2") format("woff2"),
+    url("/font/Rubik-SemiBold.woff") format("woff");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Rubik";
+  src: url("/font/Rubik-SemiBoldItalic.woff2") format("woff2"),
+    url("/font/Rubik-SemiBoldItalic.woff") format("woff");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+*,
+*::before,
+*::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.container {
+  width: 1240px;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin: 0 auto;
+}
+.header__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f6f6f6;
+  padding: 18px;
+}
+.header__img {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.header__info {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.header__span {
+  color: blue;
+}
+.header__info__left {
+  display: flex;
+  align-items: center;
+}
+.header__info__right {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+input:checked + label {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  background: #ffffff;
+}
+.input {
+  margin-left: 247px;
+  position: relative;
+}
+
+.input::before {
+  content: "";
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  top: 12px;
+  left: 15px;
+  background-image: url(./img/search.svg);
+  background-size: cover;
+  z-index: 1;
+}
+.header__search {
+  padding: 10px;
+  border-radius: 50px;
+  border-color: transparent;
+  opacity: 0.6;
+  padding-left: 41px;
+}
+label {
+  font-size: 13px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  padding: 8px; 
+}
+.header__box {
+  display: inline-block;
+  background: #dce6ff;
+  border-radius: 39px;
+  padding: 8px;
+  font-family: Rubik;
+  font-weight: 400;
+  font-size: 13px;
+}
+.header__list {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.header__item {
+  list-style: none;
+}
+.item__link {
+  text-decoration: none;
+  color: black;
+}
+.header__link {
+  text-decoration: none;
+  color: white;
+  background-color: #7296ec;
+  border-color: transparent;
+  padding: 12px 8px;
+  border-radius: 10px;
+  width: 80px;
+  text-align: center;
+}
+.header__middle {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+.header__list {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header__item__link {
+  text-decoration: none;
+  color: #7f7f7f;
+  font-family: Rubik;
+  font-weight: 500;
+  font-size: 18px;
+}
+/* Table */
+.table {
+  margin: 20px 20px;
+}
+
+.table__list {
+  display: flex;
+  flex-wrap: wrap;
+}
+.table__item {
+  list-style: none;
+  width: 393px;
+  background: #f6f6f6;
+  padding: 20px 20px;
+  border-radius: 20px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+.item_activ {
+  margin: 0;
+  margin-bottom: 10px;
+}
+.table__subtitle {
+  padding-bottom: 10px;
+  font-family: Rubik;
+  font-weight: 500;
+  font-size: 20px;
+}
+.table__subtext {
+  padding-bottom: 15px;
+  font-family: Rubik;
+  font-weight: 400;
+  font-size: 16px;
+}
+.table__footer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-top: 15px;
+}
+.table__footer__link {
+  text-decoration: none;
+  color: #000;
+}
+/* Hero */
+.hero {
+  padding: 20px 20px;
+}
+.hero__info__list {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.hero__info__list__item {
+  list-style: none;
+}
+.hero__info__link {
+  text-decoration: none;
+  color: #000;
+  opacity: 0.4;
+  font-size: 18px;
+}
+.content__info__list__item {
+  display: inline-block;
+  width: 345px;
+  text-align: center;
+  vertical-align: middle;
+  background-color: rgba(246, 246, 246, 1);
+  padding: 20px 17px 15px;
+  border-radius: 15px;
+  margin-left: -14px;
+  padding-right: 30px;
+  flex-wrap: wrap;
+}
+.list__item__active {
+  margin-right: 0;
+}
+.content__info__list__item__title {
+  margin-bottom: 10px;
+  font-weight: 500;
+  font-size: 20px;
+}
+.content__info__list__item__text {
+  margin-bottom: 15px;
+  font-weight: 400;
+  font-size: 16px;
+}
+.content__info__bottom {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+/* World */
+.world {
+  margin: 20px 20px;
+}
+.world__left {
+  width: 797px;
+}
+.ti_tle {
+  font-family: Rubik;
+  font-weight: 500;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+.world__item {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  background: #f6f6f6;
+  padding: 20px 20px;
+  border-radius: 15px;
+}
+.world__link_btn {
+  display: inline-block;
+  text-align: center;
+  text-decoration: none;
+  color: #000;
+  border: 1px solid darkred;
+  border-radius: 10px;
+  padding: 17px;
+  background: #eaeaea;
+  border: none;
+  width: 100%;
+  font-family: Rubik;
+  font-weight: 500;
+  font-size: 16px;
+}
+.world__info {
+  display: flex;
+  font-family: Rubik;
+  font-weight: 400;
+  font-size: 16px;
+}
+.world__subtitle {
+  padding-bottom: 10px;
+}
+.world__subtext {
+  padding-bottom: 27px;
+}
+.world__footer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.world__footer__link {
+  text-decoration: none;
+  color: black;
+}
+.world__right {
+  width: 395px;
+  height: 490px;
+  background-color: #f6f6f6;
+  border-radius: 15px;
+  padding: 20px;
+  margin-left: 10px;
+}
+
+.world__link .world__body {
+  width: 359px;
+  height: 1px;
+  background-color: #d2d2d2;
+  margin-left: 0px;
+}
+.world__title {
+  font-family: Rubik;
+  font-weight: 500;
+  font-size: 24px;
+  padding-bottom: 25px;
+}
+
+.wold__img {
+  margin-top: 38px;
+  width: 395px;
+  height: 470px;
+  margin-left: -18px;
+}
+.world__subtitle__two {
+  font-family: Rubik;
+  font-weight: 500;
+  font-size: 18px;
+  padding-bottom: 8px;
+}
+.world__subtext {
+  font-family: Rubik;
+  font-weight: 400;
+  font-size: 13px;
+  padding-bottom: 20px;
+}
+.world__subtext__two {
+  font-family: Rubik;
+  font-weight: 400;
+  font-size: 13px;
+}
+.world__body {
+  margin-bottom: 8px;
+}
+/* Footer */
+.footer {
+  padding: 20px 20px;
+  background-color: #7296ec;
+}
+.footer__img {
+  margin-bottom: 15px;
+}
+.footer__info {
+  display: flex;
+  justify-content: space-between;
+}
+.footer__left__text {
+  width: 235px;
+  font-family: Rubik;
+  font-weight: 400;
+  font-size: 13.5px;
+  color: white;
+}
+.footer__item {
+  font-family: Rubik;
+  font-weight: 500;
+  font-size: 16px;
+  list-style: none;
+  padding-bottom: 20px;
+}
+.footer__item a {
+  text-decoration: none;
+  color: white;
+}
+.footer__img {
+  color: white;
+}
+.line {
+  display: inline-block;
+  width: 100%;
+  height: 1px;
+  background-color: white;
+}
+
+.footer__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.footer__title {
+  width: 161px;
+  color: white;
+  font-family: Rubik;
+  font-weight: 500;
+  font-size: 18px;
+}
+.footer__bottom__list {
+  display: flex;
+  gap: 10px;
+}
+.button__item {
+  list-style: none;
+}
